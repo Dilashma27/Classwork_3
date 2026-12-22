@@ -1,42 +1,48 @@
-import 'package:flutter/widgets.dart';
 import 'package:material_ui/material_ui.dart';
 
 class DashboardCardWidget extends StatelessWidget {
-  const new({
+  final String title;
+  final IconData icon;
+  final Color iconBgColor;
+  final VoidCallback onTap;
+
+  const DashboardCardWidget({
     super.key,
     required this.title,
     required this.icon,
+    required this.iconBgColor,
     required this.onTap,
   });
 
-  final String title;
-  final IconData icon;
-  final VoidCallback onTap;
-
   @override
   Widget build(BuildContext context) {
-    return Card(
-      elevation: 4,
+    return Material(
+      color: const Color(0xFFF3F5F7),
+      elevation: 3,
+      shadowColor: Colors.black26,
+      borderRadius: BorderRadius.circular(18),
       child: InkWell(
         onTap: onTap,
-        borderRadius: BorderRadius.circular(12),
-        child: Padding(
-          padding: const EdgeInsets.all(16),
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              Icon(icon, size: 45, color: Colors.red),
-              const SizedBox(height: 12),
-              Text(
-                title,
-                style: const TextStyle(
-                  fontSize: 16,
-                  fontWeight: FontWeight.bold,
-                ),
-                textAlign: TextAlign.center,
+        borderRadius: BorderRadius.circular(18),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Icon(
+              icon,
+              size: 46,
+              color: const Color(0xFF2196F3),
+            ),
+            const SizedBox(height: 18),
+            Text(
+              title,
+              textAlign: TextAlign.center,
+              style: const TextStyle(
+                fontSize: 16,
+                fontWeight: FontWeight.w700,
+                color: Color(0xFF1F2933),
               ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );
