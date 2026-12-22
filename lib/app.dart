@@ -1,4 +1,4 @@
-import 'package:classwork_3/pages/dashboard_page.dart';
+import 'package:classwork_3/bottom_pages/dashboard2_page.dart';
 import 'package:flutter/widgets.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -14,7 +14,7 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.white),
         useMaterial3: true,
       ),
-      home: const DashboardPage()
+      home: const Dashboard2Page()
       
     );
   }
