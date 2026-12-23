@@ -52,11 +52,11 @@ class _ArithmeticPageState extends State<ArithmeticPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Arithmetic'),
-        backgroundColor: Colors.blue,
-        foregroundColor: Colors.white,
-      ),
+      // appBar: AppBar(
+      //   title: const Text(''),
+      //   backgroundColor: Colors.blue,
+      //   foregroundColor: Colors.white,
+      // ),
 
       body: Padding(
         padding: const EdgeInsets.all(20),

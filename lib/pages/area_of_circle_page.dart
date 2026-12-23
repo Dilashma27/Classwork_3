@@ -38,11 +38,15 @@ class _AreaOfCirclePageState extends State<AreaOfCirclePage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Area of Circle'),
-        backgroundColor: Colors.blue,
-        foregroundColor: Colors.white,
-      ),
+      // appBar: AppBar(
+      //   title: const Text('Area of Circle',
+      //   style: TextStyle(
+      //     fontFamily: 'OpenSans Italic',
+      //     fontSize: 20,
+      //   )),
+      //   backgroundColor: Colors.blue,
+      //   foregroundColor: Colors.white,
+      // ),
 
       body: Padding(
         padding: const EdgeInsets.all(20),

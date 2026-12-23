@@ -46,11 +46,11 @@ class _SimpleInterestPageState extends State<SimpleInterestPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Simple Interest'),
-        backgroundColor: Colors.blue,
-        foregroundColor: Colors.white,
-      ),
+      // appBar: AppBar(
+      //   title: const Text('Simple Interest'),
+      //   backgroundColor: Colors.blue,
+      //   foregroundColor: Colors.white,
+      // ),
 
       body: Padding(
         padding: const EdgeInsets.all(20),
